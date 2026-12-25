@@ -40,7 +40,7 @@
     "drizzle-orm": "0.36.4",
     "ip2location-nodejs": "9.6.1",
     "nitropack": "2.9.7",
-    "papaparse": "5.4.1",
+    "papaparse": "5.7.1",
     "pg": "8.13.1",
     "prettier": "3.3.2",
     "std-env": "3.8.0",
